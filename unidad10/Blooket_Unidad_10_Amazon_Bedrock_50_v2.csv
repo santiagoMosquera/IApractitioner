@@ -1,0 +1,53 @@
+﻿"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,Answer 3 (Optional),Answer 4 (Optional),Time Limit (sec) (Max: 300 seconds),Correct Answer(s) (Only include Answer #)
+1,¿Cuál es el propósito principal de Amazon Bedrock?,Administrar bases relacionales,Crear aplicaciones de IA generativa,Etiquetar datasets,Entrenar exclusivamente modelos propios,20,2
+2,¿Qué distingue a SageMaker AI de Bedrock?,Se limita a recuperar documentos,Solo permite usar LLM mediante API,Incluye únicamente filtros de contenido,Mayor control del entrenamiento y despliegue,20,4
+3,¿Qué distingue al sesgo de una alucinación?,El sesgo solo ocurre en el entrenamiento,El sesgo es un patrón sistemático de resultados,La alucinación siempre es discriminatoria,La alucinación es un error de medición,20,2
+4,¿Qué criterio importa al elegir un modelo?,"Calidad, latencia y costo",Únicamente proveedor del modelo,Únicamente longitud de salida,Únicamente cantidad de parámetros,20,1
+5,¿Qué significa latencia en inferencia?,Cantidad de parámetros,Número de ejemplos de entrenamiento,Tiempo de respuesta,Capacidad de almacenamiento,20,3
+6,¿Qué permite comparar modelos para un caso de uso?,Seleccionar el de mayor tamaño,Evaluación con ejemplos representativos,Medir solo sus tokens de entrada,Comparar solo sus nombres,20,2
+7,¿Qué servicio facilita el entrenamiento personalizado de ML?,Amazon SageMaker AI,Amazon Bedrock Guardrails,Amazon Bedrock Knowledge Bases,Amazon OpenSearch Service,20,1
+8,¿Qué significa RAG?,Retrieval-Assisted Governance,Response-Automated Generation,Retrieval-Augmented Generation,Reasoning-Augmented Guidance,20,3
+9,¿Qué hace RAG antes de generar la respuesta?,Entrena un clasificador,Actualiza los pesos del modelo,Recupera información pertinente,Aumenta la temperatura,20,3
+10,¿Qué capacidad de Bedrock facilita implementar RAG?,Knowledge Bases,Model Evaluation,Provisioned Throughput,Guardrails,20,1
+11,¿Qué es un embedding?,Respuesta esperada,Instrucción del sistema,Etiqueta de clasificación,Representación numérica del contenido,20,4
+12,¿Qué almacena una base vectorial para búsquedas semánticas?,Hiperparámetros,Pesos completos del LLM,Reglas de seguridad,Embeddings,20,4
+13,¿Qué busca una búsqueda semántica?,Igualdad de formato,Similitud de significado,Coincidencia exacta de caracteres,Coincidencia de longitud,20,2
+14,¿Qué servicio admite búsqueda vectorial?,Amazon Transcribe,Amazon Polly,Amazon OpenSearch Service,AWS IAM,20,3
+15,¿Qué servicio relacional admite almacenamiento vectorial?,AWS CloudTrail,Amazon Aurora,Amazon Lex,Amazon Textract,20,2
+16,¿Qué motor de RDS admite pgvector?,MariaDB,SQL Server,PostgreSQL,MySQL,20,3
+17,¿Qué servicio de grafos figura entre las opciones vectoriales del temario?,Amazon Neptune,Amazon Rekognition,Amazon Comprehend,Amazon Personalize,20,1
+18,¿RAG necesita modificar los pesos del modelo?,"Sí, mediante fine-tuning","Sí, mediante pre-training","No, añade contexto en inferencia","Sí, mediante distillation",20,3
+19,¿Qué dos componentes se evalúan en RAG?,Temperatura y Top P,Entrenamiento y etiquetado,Cifrado y autenticación,Recuperación y generación,20,4
+20,¿Qué caracteriza a un agente de IA?,Puede coordinar pasos y usar herramientas,Solo genera texto sin ejecutar herramientas,Solo almacena embeddings,Solo clasifica datos etiquetados,20,1
+21,¿Qué es Bedrock Agents?,Capacidad administrada de orquestación de agentes,Base de datos vectorial,Métrica de evaluación,SDK de etiquetado,20,1
+22,¿Qué es Amazon Bedrock AgentCore?,Plataforma para operar agentes,Modelo fundacional,Métrica semántica,Protocolo de conexión de herramientas,20,1
+23,¿Qué es Strands Agents?,Filtro de contenido,Servicio de almacenamiento vectorial,SDK para desarrollar agentes,Protocolo de cifrado,20,3
+24,¿Qué significa MCP?,Machine Context Processing,Model Context Protocol,Model Classification Pipeline,Model Control Platform,20,2
+25,¿Para qué sirve MCP?,Entrenar modelos fundacionales,Medir similitud semántica,Estandarizar la conexión con herramientas y fuentes,Bloquear contenido ofensivo,20,3
+26,"¿Strands, AgentCore y MCP pueden combinarse?","No, son tres modelos incompatibles","Sí, cumplen funciones complementarias","No, son métricas alternativas",Solo si se reentrena el LLM,20,2
+27,¿Qué diferencia a una herramienta de una Knowledge Base?,La herramienta solo mide respuestas,La herramienta puede ejecutar una operación,La herramienta siempre almacena vectores,La herramienta modifica siempre el modelo,20,2
+28,¿Qué busca Prompt Injection?,Reducir la latencia,Evaluar la precisión textual,Mejorar el contexto recuperado,Alterar instrucciones o desviar la tarea,20,4
+29,¿Qué distingue a Prompt Injection indirecta?,Proviene únicamente del prompt del usuario,Requiere acceso físico al servidor,Modifica los pesos del modelo,Proviene de contenido externo recuperado,20,4
+30,¿Qué busca un Jailbreak?,Reducir el consumo de tokens,Evadir restricciones de seguridad,Mejorar la recuperación semántica,Cambiar la arquitectura neuronal,20,2
+31,¿Puede una inyección de prompt intentar un jailbreak?,"No, son técnicas incompatibles","Sí, los objetivos pueden coincidir",Solo en modelos sin RAG,Solo durante el entrenamiento,20,2
+32,¿Qué capacidad ayuda a detectar ataques a prompts?,Amazon Aurora,Bedrock Guardrails,Bedrock Knowledge Bases,SageMaker JumpStart,20,2
+33,¿Qué significa evaluar un modelo?,Modificar sus pesos,Medir la calidad de sus resultados,Reentrenarlo obligatoriamente,Ampliar su arquitectura,20,2
+34,¿Qué es una referencia en evaluación?,Respuesta esperada,Parámetro de inferencia,Prompt del sistema,Embedding de entrada,20,1
+35,¿Qué significa BLEU?,Baseline Language Evaluation Utility,Balanced Learning Evaluation Understudy,Bidirectional Language Encoding Unit,Bilingual Evaluation Understudy,20,4
+36,¿Dónde se usa principalmente BLEU?,Traducción automática,Clasificación de ataques,Búsqueda vectorial,Detección de sesgos,20,1
+37,¿Qué mide principalmente BLEU?,Cobertura de grupos demográficos,Fidelidad según una rúbrica humana,Similitud semántica contextual,Precisión de coincidencias de secuencias,20,4
+38,¿Qué mide principalmente ROUGE en su enfoque recall?,Cobertura textual de la referencia,Similitud de embeddings contextuales,Costo de inferencia,Latencia de generación,20,1
+39,¿Dónde se utiliza principalmente ROUGE?,Evaluación de resúmenes,Reconocimiento de voz,Detección de fraude,Orquestación de agentes,20,1
+40,¿Qué métrica reconoce mejor paráfrasis mediante contexto?,Exact Match,ROUGE-N,BERTScore,BLEU,20,3
+41,¿Qué caracteriza a LLM-as-a-Judge?,Calcula únicamente cobertura textual,Mide el costo de entrenamiento,Compara únicamente palabras exactas,Un modelo evalúa según criterios,20,4
+42,¿Una puntuación alta en BLEU garantiza veracidad?,"Sí, elimina alucinaciones","Sí, verifica fuentes recuperadas","Sí, valida hechos externos","No, mide coincidencia textual",20,4
+43,¿Qué es Sampling Bias?,Prejuicio del observador,Medición sistemáticamente incorrecta,Muestra no representativa,Distorsión de recuerdos,20,3
+44,¿Qué es Measurement Bias?,Prejuicio del observador,Muestra no representativa,Error sistemático de medición,Distorsión de recuerdos,20,3
+45,¿Qué es Observer Bias?,Error sistemático del instrumento,Distorsión de recuerdos,Expectativas del observador afectan los datos,Muestra no representativa,20,3
+46,¿Qué es Recall Bias?,Muestra no representativa,Distorsión sistemática al recordar hechos,Error del instrumento de medición,Prejuicio del observador,20,2
+47,¿Qué técnica permite comparar rendimiento entre poblaciones?,Model distillation,Prompt caching,Tokenización,Análisis por subgrupos,20,4
+48,¿Qué filtro restringe temas específicos en Bedrock?,Denied Topics,Content Grounding,Model Evaluation,Knowledge Bases,20,1
+49,¿Qué filtro protege frente a exposición de datos personales?,Sensitive Information Filters,Vector Search,Model Evaluation,Denied Topics,20,1
+50,¿Qué comprueban Contextual Grounding Checks?,Equidad entre grupos demográficos,Exactitud de todos los hechos externos,Licencias de entrenamiento,Fundamentación respecto al contexto,20,4

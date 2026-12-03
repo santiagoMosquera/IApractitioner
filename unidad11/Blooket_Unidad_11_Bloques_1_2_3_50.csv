@@ -1,0 +1,53 @@
+﻿"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,Answer 3 (Optional),Answer 4 (Optional),Time Limit (sec) (Max: 300 seconds),Correct Answer(s) (Only include Answer #)
+1,¿Qué servicio corresponde a: análisis de imágenes y videos; detección de objetos y rostros?,Amazon Rekognition,SageMaker Autopilot,Amazon SageMaker AI,SageMaker Data Wrangler,20,1
+2,"¿Qué servicio corresponde a: extracción de texto, campos y tablas de documentos?",Amazon SageMaker AI,SageMaker Studio,Amazon Textract,Amazon Personalize,20,3
+3,"¿Qué servicio corresponde a: análisis de texto: sentimientos, entidades y temas?",SageMaker Canvas,Amazon Comprehend,Amazon Lex,SageMaker Studio,20,2
+4,¿Qué servicio corresponde a: conversión de voz a texto?,Amazon SageMaker AI,Amazon Transcribe,Amazon Lex,Amazon Polly,20,2
+5,¿Qué servicio corresponde a: conversión de texto a voz?,Kiro,Amazon Translate,Amazon Polly,Amazon Comprehend,20,3
+6,¿Qué servicio corresponde a: traducción automática entre idiomas?,Amazon Q Business,Amazon Translate,Amazon Textract,SageMaker Autopilot,20,2
+7,"¿Qué servicio corresponde a: creación de interfaces conversacionales de voz y texto, con intenciones y datos de entrada?",Amazon Translate,Amazon SageMaker AI,Amazon Rekognition,Amazon Lex,20,4
+8,¿Qué servicio corresponde a: generación de recomendaciones personalizadas a partir de interacciones y otros datos?,SageMaker Studio,Amazon Comprehend,Amazon Personalize,Amazon Textract,20,3
+9,¿Qué servicio corresponde a: catálogo de modelos preentrenados para desplegar o personalizar modelos compatibles?,Amazon Textract,SageMaker JumpStart,Amazon Lex,Amazon Personalize,20,2
+10,¿Qué servicio corresponde a: productividad y análisis de información empresarial mediante IA y lenguaje natural?,Amazon Quick,Amazon SageMaker AI,AWS Transform,Amazon Rekognition,20,1
+11,"¿Qué servicio corresponde a: entorno de desarrollo asistido por agentes, con requisitos, diseño, tareas, código y pruebas?",SageMaker Studio,Amazon Lex,Amazon SageMaker AI,Kiro,20,4
+12,¿Qué servicio corresponde a: modernización de aplicaciones y plataformas empresariales heredadas mediante agentes?,Amazon Quick,SageMaker Canvas,AWS Transform,Amazon Personalize,20,3
+13,"¿Qué servicio corresponde a: asistente generativo para programación, diagnóstico y operación de recursos AWS?",Amazon Rekognition,Amazon SageMaker AI,Amazon Q Developer,Amazon Comprehend,20,3
+14,¿Qué servicio corresponde a: asistente de conocimiento empresarial que responde usando fuentes corporativas y permisos?,Amazon Bedrock,Amazon Q Business,Amazon Comprehend,SageMaker JumpStart,20,2
+15,¿Qué servicio corresponde a: construcción de aplicaciones GenAI con acceso administrado a modelos fundacionales?,SageMaker JumpStart,Kiro,Amazon Personalize,Amazon Bedrock,20,4
+16,"¿Qué servicio corresponde a: construcción, entrenamiento, evaluación, despliegue y monitoreo de modelos ML?",Amazon Quick,Amazon SageMaker AI,SageMaker Studio,Amazon Rekognition,20,2
+17,¿Qué servicio corresponde a: interfaz visual para construir modelos y obtener predicciones sin escribir código?,SageMaker Canvas,Amazon Q Developer,Amazon Comprehend,Amazon Transcribe,20,1
+18,¿Qué servicio corresponde a: entorno integrado de trabajo para desarrollar y gestionar proyectos de machine learning?,Amazon Transcribe,Amazon Quick,Amazon Q Developer,SageMaker Studio,20,4
+19,"¿Qué servicio corresponde a: autoML: automatiza selección, entrenamiento y ajuste de modelos candidatos?",SageMaker Studio,SageMaker Autopilot,Amazon Rekognition,Amazon Comprehend,20,2
+20,"¿Qué servicio corresponde a: preparación, limpieza y transformación visual de datos; integrado en Canvas?",Amazon Textract,Amazon Lex,SageMaker Autopilot,SageMaker Data Wrangler,20,4
+21,¿Qué tecnología conversacional está relacionada con Amazon Lex?,Alexa,Amazon Personalize,SageMaker Canvas,Amazon Quick,20,1
+22,¿Qué servicio se asocia con la tecnología de recomendaciones de Amazon.com?,Amazon Personalize,Amazon Comprehend,Amazon Quick,Amazon Lex,20,1
+23,¿Qué significa fine-tuning en JumpStart?,Recuperar documentos sin entrenamiento,Afinar un modelo preentrenado,Monitorear predicciones,Entrenar siempre desde cero,20,2
+24,¿Kiro está limitado a aplicaciones para AWS?,"Sí, solo Lambda","No, admite desarrollo general","Sí, solo SageMaker","Sí, solo CloudFormation",20,2
+25,¿Qué diferencia a Canvas de Studio?,Canvas solo monitorea modelos,Canvas permite ML sin código,Studio solo traduce textos,Canvas es un servicio de voz,20,2
+26,¿Qué distingue Autopilot de Data Wrangler?,Ambos solo despliegan agentes,Autopilot automatiza ML; Data Wrangler prepara datos,Ambos son servicios de voz,Autopilot prepara datos; Data Wrangler traduce,20,2
+27,¿Qué significa Bias en IA responsable?,Estabilidad ante variaciones,Sesgo sistemático,Equidad de resultados,Veracidad de respuestas,20,2
+28,¿Qué significa Fairness?,Inclusión,Robustez,Equidad,Veracidad,20,3
+29,¿Qué significa Inclusivity?,Equidad,Seguridad frente a daños,Veracidad,Inclusión,20,4
+30,¿Qué significa Robustness?,Robustez,Inclusión,Equidad,Sesgo,20,1
+31,¿Qué significa Safety en IA responsable?,Prevenir daños,Aumentar precisión siempre,Maximizar cobertura de datos,Explicar predicciones,20,1
+32,¿Qué significa Veracity?,Robustez,Veracidad,Equidad,Inclusión,20,2
+33,¿Qué distingue Fairness de Inclusivity?,Veracidad frente a seguridad,Varianza frente a sesgo estadístico,Precisión frente a latencia,Equidad de resultados frente a consideración de poblaciones,20,4
+34,¿Qué característica busca mantener el rendimiento ante variaciones?,Veracity,Robustness,Fairness,Inclusivity,20,2
+35,¿Qué caracteriza a Diverse Datasets?,Igual cantidad obligatoria por clase,Una sola población,Variedad de condiciones y características,Fuentes exclusivamente oficiales,20,3
+36,¿Qué caracteriza a Inclusive Datasets?,Usar únicamente datos sintéticos,Eliminar todas las clases minoritarias,Aumentar el número de parámetros,Considerar las poblaciones involucradas,20,4
+37,¿Qué caracteriza a Balanced Datasets?,Fuentes siempre públicas,Representación adecuada de las clases,Datos de una única clase,Datos sin etiquetas obligatoriamente,20,2
+38,¿Qué caracteriza a Curated Data Sources?,Fuentes seleccionadas al azar,Clases siempre al 50%,Datos sin validar,Fuentes seleccionadas y revisadas,20,4
+39,¿Un dataset balanceado exige siempre 50% por clase?,Solo si utiliza Canvas,"No, depende del problema","Sí, sin excepciones",Solo si es RAG,20,2
+40,¿Qué es Underfitting?,Alta precisión en datos nuevos,Ausencia de sesgo discriminatorio,Aprendizaje excesivo del ruido,Aprendizaje insuficiente de patrones,20,4
+41,¿Qué es Overfitting?,Balance perfecto de clases,Sobreajuste a los datos de entrenamiento,Subajuste por modelo simple,Selección de fuentes confiables,20,2
+42,¿Qué rendimiento suele presentar Underfitting?,Alto en entrenamiento y bajo en nuevos,Alto en ambos,Bajo en entrenamiento y siempre alto en nuevos,Bajo en entrenamiento y datos nuevos,20,4
+43,¿Qué rendimiento suele presentar Overfitting?,Alto en entrenamiento y peor en datos nuevos,Bajo en ambos,Siempre bajo en entrenamiento,Igual y alto en ambos,20,1
+44,¿Qué es el bias estadístico?,Sensibilidad a cambios de muestra,Discriminación necesariamente,Tiempo de inferencia,Error asociado a simplificaciones del modelo,20,4
+45,¿Qué es la varianza en ML?,Proporción de clases,Error por simplificación sistemática,Sensibilidad a cambios en los datos de entrenamiento,Tamaño de la ventana de contexto,20,3
+46,¿Qué problema se asocia con alto bias estadístico?,Overfitting,Grounding,Underfitting,Data labeling,20,3
+47,¿Qué problema se asocia con alta varianza?,Equidad,Curación de fuentes,Underfitting,Overfitting,20,4
+48,¿Qué técnica compara métricas entre grupos de población?,Label Quality Analysis,Prompt Tuning,Model Distillation,Subgroup Analysis,20,4
+49,¿Qué herramienta AWS detecta sesgos y explica predicciones?,SageMaker JumpStart,SageMaker Clarify,SageMaker Ground Truth,SageMaker Model Monitor,20,2
+50,¿Qué diferencia Ground Truth de Model Monitor?,Ambos solo explican predicciones,Entrenar modelos frente a traducir texto,Etiquetar datos frente a monitorear modelos desplegados,Monitorear modelos frente a etiquetar datos,20,3
